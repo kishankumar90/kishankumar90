@@ -3,13 +3,14 @@
 🎓 B.Tech CSE (Data Science) Student
 
 ### About Me
-- 🌱 Currently learning Python and C
+- 🐍 learned python 
+- 🌱 Currently learning C
 - 💻 Interested in Data Science
 - 🚀 Learning Programming and Problem Solving
 
 ### Languages
 - Python
-- C
+- C (Currently learning....)
 
 ### Goals
 - Improve my coding skills
