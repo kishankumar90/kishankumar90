@@ -10,7 +10,7 @@
 
 ### Languages
 - Python
-- C (Currently learning....)
+- C (Currently learning)
 
 ### Goals
 - Improve my coding skills
