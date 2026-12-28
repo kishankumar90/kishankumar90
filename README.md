@@ -27,3 +27,9 @@
 
 ![VS Code](https://img.shields.io/badge/VS_Code-Using-blue?logo=visualstudiocode&logoColor=white)
 
+## 🚀 My Python Projects
+
+1. [python-learning](https://github.com/kishankumar90/python-learning)
+2. [Python-Basic-Programs](https://github.com/kishankumar90/Python-Basic-Programs)
+3. [python-practice--programs](https://github.com/kishankumar90/python-practice--programs)
+4. [Project-_Python-_Practice](https://github.com/kishankumar90/Project-_Python-_Practice)
