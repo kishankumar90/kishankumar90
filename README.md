@@ -19,7 +19,7 @@
 
 ## 🛠️ Skills & Tools
 
-![Python](https://img.shields.io/badge/Python-Learned-blue?logo=python&logoColor=white)
+https://img.shields.io/badge/Python-Learned-blue?logo=python
 
 ![C](https://img.shields.io/badge/C-Currently_Learning-blue?logo=c&logoColor=white)
 
