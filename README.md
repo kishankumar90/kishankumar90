@@ -3,7 +3,7 @@
 🎓 B.Tech CSE (Data Science) Student
 
 ### About Me
-- 🐍 learned python 
+- 🐍 Python – Intermediate
 - 🌱 Currently learning C
 - 💻 Interested in Data Science
 - 🚀 Learning Programming and Problem Solving
